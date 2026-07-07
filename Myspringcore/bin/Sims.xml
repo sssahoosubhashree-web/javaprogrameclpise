@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<bean id="air" class="com.mypro.www.Airtel"></bean>
+<bean id="vd" class="com.mypro.www.Vodaphone"></bean>
+<bean id="m" class="com.mypro.www.Mobile">
+	<constructor-arg name="s" ref="vd"></constructor-arg>
+
+</bean>
+</beans>
